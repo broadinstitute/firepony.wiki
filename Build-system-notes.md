@@ -12,7 +12,7 @@ This functionality is disabled by default, as Boost is a very big library and it
 
 ## Intel Threading Building Blocks
 
-The build system for Intel TBB is archaic and imposes some uncommon constraints on the host system. It has no way of selecting a compiler and will always use /usr/bin/gcc as the compiler. This creates problems on Ubuntu 12 (and possibly other distributions) since the default system compiler can not build TBB.
+The build system for Intel TBB imposes some uncommon constraints on the host system. It has no way of selecting a compiler and will always use /usr/bin/gcc as the compiler. This creates problems on Ubuntu 12 (and possibly other distributions) since the default system compiler can not build TBB.
 
 The fix for this problem is to make sure gcc 4.9 is the default system compiler when building Firepony.
 
