@@ -30,7 +30,16 @@ Firepony requires the following build-time dependencies:
 
 ## Building on Ubuntu 14.04
 
-On Ubuntu 14.04, you can install build-time dependencies by running:
+The NVIDIA CUDA toolkit can be installed with the following commands:
+
+    wget http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1404/x86_64/cuda-repo-ubuntu1404_7.0-28_amd64.deb
+    sudo dpkg -i cuda-repo-ubuntu1404_7.0-28_amd64.deb
+    sudo apt-get update
+    sudo apt-get install cuda-toolkit-7-0
+
+As an alternative, installing via the generic .run file installer from NVIDIA will work as well.
+
+Build-time dependencies can be installed by running:
 
     sudo apt-get install cmake make git zlib1g-dev python-software-properties
 
@@ -55,6 +64,15 @@ At this point, you can clone the Firepony repository and build:
     make -j8
 
 ### Building on Ubuntu 12
+
+The NVIDIA CUDA toolkit can be installed with the following commands:
+
+    wget http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1204/x86_64/cuda-repo-ubuntu1204_7.0-28_amd64.deb
+    sudo dpkg -i cuda-repo-ubuntu1204_7.0-28_amd64.deb
+    sudo apt-get update
+    sudo apt-get install cuda-toolkit-7-0
+
+As an alternative, installing via the generic .run file installer from NVIDIA will work as well.
 
 Install build-time dependencies:
 
