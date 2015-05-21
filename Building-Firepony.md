@@ -7,6 +7,7 @@ Firepony requires the following build-time dependencies:
 - CMake 2.8
 - GNU Make
 - git
+- zlib
 
 ## Generic build instructions
 
@@ -21,10 +22,6 @@ Firepony requires the following build-time dependencies:
     cd build
     cmake ..
 
-If Boost is not available on your system, add `-DUSE_SYSTEM_BOOST=0` to the CMake command line:
-
-    cmake -DUSE_SYSTEM_BOOST=0 ..
-
 3 - Run make
 
 `make -j8`
@@ -35,7 +32,7 @@ If Boost is not available on your system, add `-DUSE_SYSTEM_BOOST=0` to the CMak
 
 On Ubuntu 14.04, you can install build-time dependencies by running:
 
-    sudo apt-get install cmake make git zlib1g-dev libboost1.55-dev libboost-test1.55-dev python-software-properties
+    sudo apt-get install cmake make git zlib1g-dev python-software-properties
 
 This installs everything except for gcc 4.9. To get the compiler installed, use the ubuntu-toolchain-r PPA:
 
@@ -80,5 +77,5 @@ Clone the Firepony repository and prepare the build directory:
 
 On Ubuntu 12, special CMake flags are required:
 
-    cmake -DFORCE_TSX_OFF=1 -DUSE_SYSTEM_BOOST=0 ..
+    cmake -DFORCE_TSX_OFF=1 ..
     make -j8
