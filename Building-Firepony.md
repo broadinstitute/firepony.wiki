@@ -70,7 +70,7 @@ Install gcc 4.9 and set it as the default compiler for the system:
 
 Clone the Firepony repository and prepare the build directory:
 
-    git clone https://github.com/broadinstitute/firepony.git`
+    git clone https://github.com/broadinstitute/firepony.git
     cd firepony
     mkdir build
     cd build
