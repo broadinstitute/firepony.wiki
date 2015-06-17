@@ -77,7 +77,7 @@ As an alternative, installing via the generic .run file installer from NVIDIA wi
 
 Install build-time dependencies:
 
-    sudo apt-get install cmake make git zlib1g-dev python-software-properties
+    sudo apt-get install cmake make git zlib1g-dev
 
 Install gcc 4.9 and set it as the default compiler for the system:
 
