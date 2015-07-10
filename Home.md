@@ -40,9 +40,9 @@ Firepony usage is very straightforward. As inputs, you'll need:
 
 The command line for Firepony using default settings should be:
 
-    firepony -r reference.fa -s dbsnp.bcf input.bam > output.txt
+    firepony -r reference.fa -s dbsnp.bcf -o recal_tables.txt input.bam
 
-Firepony will run the recalibration algorithm and print out the recalibration tables to the standard output, which should generally be redirected to a file. This table can be used as input to GATK -T PrintReads to apply the recalibration to the read file.
+Firepony will run the recalibration algorithm and write the recalibration tables to recal_tables.txt. This file can be used as input to GATK -T PrintReads to apply the recalibration to a BAM/SAM file.
 
 ## Building from source
 
