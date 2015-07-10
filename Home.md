@@ -9,7 +9,7 @@ Ubuntu and Debian packages for various operating system versions are available a
 Quick install instructions for Ubuntu/Debian-based systems:
 
     sudo apt-get install software-properties-common
-    sudo add-apt-repository http://packages.shadau.com/
+    sudo add-apt-repository http://packages.shadau.com/debian
     sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-key 285514D704F4CDB7
     sudo apt-get update
     sudo apt-get install firepony
