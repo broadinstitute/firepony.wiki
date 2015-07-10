@@ -24,9 +24,11 @@ Quick install instructions for Ubuntu/Debian-based systems:
 
 ## Using Firepony
 
-### GPU drivers
+### GPU acceleration
 
-For systems with NVIDIA GPUs, the NVIDIA driver must be installed in order for Firepony to detect and use the GPUs. This is generally installed as part of the CUDA toolkit installer; if the toolkit is not present, the driver can be downloaded directly from the NVIDIA driver page.
+GPU acceleration is automatically enabled on supported systems. An NVIDIA GPU (Kepler or higher) with at least 4GB of memory is required. Multiple GPUs are supported and will be enabled automatically.
+
+Note that the NVIDIA driver must be installed in order for Firepony to detect and use the GPUs. This is generally installed as part of the CUDA toolkit installer; if the toolkit is not present, the driver can be downloaded directly from the NVIDIA driver page.
 
 A list of drivers for Linux is available at http://www.nvidia.com/object/unix.html
 
