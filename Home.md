@@ -4,7 +4,7 @@ Firepony is a C++/CUDA implementation of the GATK BaseRecalibrator algorithm.
 
 ## Binary installation instructions
 
-Ubuntu and Debian packages for various operating system versions are available at http://packages.shadau.com/debian/
+Binary packages for various operating system versions are available at http://packages.shadau.com/
 
 Quick install instructions for Ubuntu/Debian-based systems:
 
@@ -21,6 +21,17 @@ Quick install instructions for Ubuntu/Debian-based systems:
     # install firepony
     sudo apt-get update
     sudo apt-get install firepony
+
+Quick install instructions for CentOS 7 and Fedora 21:
+
+    # Obtain the correct repo file for your operating system version
+    # CentOS 7:
+    sudo curl http://packages.shadau.com/rpm/centos-7/packages.shadau.com.repo > /etc/yum.repos.d/packages.shadau.com.repo
+    # Fedora 21:
+    sudo curl http://packages.shadau.com/rpm/centos-7/packages.shadau.com.repo > /etc/yum.repos.d/packages.shadau.com.repo
+
+    # Install the package with yum
+    sudo yum install firepony
 
 ## Using Firepony
 
