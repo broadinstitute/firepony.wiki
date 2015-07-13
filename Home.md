@@ -22,15 +22,14 @@ Quick install instructions for Ubuntu/Debian-based systems:
     sudo apt-get update
     sudo apt-get install firepony
 
-Quick install instructions for CentOS 7 and Fedora 21:
+Quick install instructions for CentOS 7:
 
-    # Obtain the correct repo file for your operating system version
-    # CentOS 7:
     sudo curl http://packages.shadau.com/rpm/centos-7/packages.shadau.com.repo > /etc/yum.repos.d/packages.shadau.com.repo
-    # Fedora 21:
-    sudo curl http://packages.shadau.com/rpm/centos-7/packages.shadau.com.repo > /etc/yum.repos.d/packages.shadau.com.repo
+    sudo yum install firepony
 
-    # Install the package with yum
+Quick install instructions for Fedora 21:
+
+    sudo curl http://packages.shadau.com/rpm/centos-7/packages.shadau.com.repo > /etc/yum.repos.d/packages.shadau.com.repo
     sudo yum install firepony
 
 ## Using Firepony
