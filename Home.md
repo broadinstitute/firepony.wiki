@@ -24,14 +24,14 @@ Quick install instructions for Ubuntu/Debian-based systems:
 
 Quick install instructions for CentOS 7:
 
-    sudo curl http://packages.shadau.com/rpm/centos-7/packages.shadau.com.repo \
-        > /etc/yum.repos.d/packages.shadau.com.repo
+    sudo curl -o /etc/yum.repos.d/packages.shadau.com.repo \
+        http://packages.shadau.com/rpm/centos-7/packages.shadau.com.repo
     sudo yum install firepony
 
 Quick install instructions for Fedora 21:
 
-    sudo curl http://packages.shadau.com/rpm/fedora-21/packages.shadau.com.repo \
-        > /etc/yum.repos.d/packages.shadau.com.repo
+    sudo curl -o /etc/yum.repos.d/packages.shadau.com.repo \
+        http://packages.shadau.com/rpm/fedora-21/packages.shadau.com.repo
     sudo yum install firepony
 
 ## Using Firepony
