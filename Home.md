@@ -29,7 +29,7 @@ Quick install instructions for CentOS 7:
 
 Quick install instructions for Fedora 21:
 
-    sudo curl http://packages.shadau.com/rpm/centos-7/packages.shadau.com.repo > /etc/yum.repos.d/packages.shadau.com.repo
+    sudo curl http://packages.shadau.com/rpm/fedora-21/packages.shadau.com.repo > /etc/yum.repos.d/packages.shadau.com.repo
     sudo yum install firepony
 
 ## Using Firepony
