@@ -13,7 +13,7 @@ Firepony requires the following build-time dependencies:
 
 1 - Clone the Firepony source tree
 
-`git clone https://github.com/broadinstitute/firepony.git`
+`git clone --recursive https://github.com/broadinstitute/firepony.git`
 
 2 - Create the CMake build tree
 
